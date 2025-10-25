@@ -1,0 +1,11 @@
+# Core dependencies
+requests>=2.31.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Optional: GitHub API를 더 효율적으로 사용하려면
+PyGithub>=2.1.0
+
+# Optional: Progress bar for better UX
+tqdm>=4.66.0
