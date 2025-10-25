@@ -84,3 +84,6 @@ logs/
 *.swp
 *.swo
 *~
+
+dataset.json
+dataset.jsonl
